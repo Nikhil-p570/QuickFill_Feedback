@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickFill Feedback</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>QuickFill</h1>
+            <p>Select rating to fill all fields</p>
+        </header>
+
+        <div class="rating-grid">
+            <button class="rating-btn btn-1" data-value="1">1<span>Poor</span></button>
+            <button class="rating-btn btn-2" data-value="2">2<span>Fair</span></button>
+            <button class="rating-btn btn-3" data-value="3">3<span>Good</span></button>
+            <button class="rating-btn btn-4" data-value="4">4<span>Excellent</span></button>
+        </div>
+
+        <div class="actions">
+            <button id="clear-btn" class="secondary-btn">Clear All</button>
+        </div>
+        
+        <div id="status" class="status"></div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>

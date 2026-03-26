@@ -1,0 +1,4 @@
+# Ignore binary assets that shouldn't be in version control if needed
+*.zip
+.DS_Store
+Thumbs.db

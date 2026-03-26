@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "QuickFill Feedback",
+  "version": "1.0",
+  "description": "Effortlessly automate college feedback forms with a sleek, premium one-click rating tool.",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Fill Feedback",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
