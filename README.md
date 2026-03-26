@@ -16,4 +16,3 @@ Effortlessly automate college feedback forms with a sleek, premium one-click rat
 - **Smart Detection**: Support for iframes and nested forms.
 
 ---
-Built with ❤️ by Antigravity
